@@ -1,71 +1,84 @@
 {
-  "_note": "DRAFT from source doc, used to verify rendering. Overwritten by the verified fact-check output.",
+  "_note": "Authored from the adversarial fact-check (39 agents). Every claim here survived two skeptic reviews or was corrected to its defensible version. Strategy notes and full reviewer detail live in docs/factcheck.",
   "hero_asks": [
-    "Cook in real fat: replace the 90/10 refined-seed-oil blend with olive oil, and use a higher-quality avocado oil for high-heat stations.",
-    "Drop the cosmetic and needless additives: synthetic dyes, caramel color, added phosphate in ground beef, and MSG-family flavor bases in dishes that should be built from real ingredients.",
+    "Cook in real fat. Replace the 90/10 refined-seed-oil blend with olive oil, and use a good avocado oil for the high-heat stations.",
+    "Cut the cosmetic and needless additives: no synthetic dyes or caramel color for looks, no phosphate-and-water in the ground beef, no MSG-family flavor bases in dishes that should be built from real ingredients.",
     "Serve the honest version of the dishes you already make well, with short, readable ingredient lists."
   ],
   "strong_flags": [
     {
-      "dish": "Caribbean Rice and Red Beans",
-      "label_string": "Real base: basmati, kidney beans, onion, garlic, peppers, herbs. Flavor base adds: Maltodextrin, Hydrolyzed Corn Protein, Disodium Inosinate, Disodium Guanylate. Label: \"NO ADDED MSG\".",
-      "problem": "The dish starts from real ingredients, then leans on a shortcut flavor base built on MSG-family umami enhancers (inosinate and guanylate). The \"NO ADDED MSG\" line is a dodge: these are typically paired with hidden glutamates and do the same job.",
-      "real_kitchen_fix": "Build the flavor from sauteed mirepoix and real stock, the way the rest of the kitchen already cooks.",
-      "verdict": "solid",
-      "citation": "Carolina Dining published ingredient label"
-    },
-    {
       "dish": "Santa Fe Beef",
       "label_string": "BEEF, WATER, SALT, SODIUM PHOSPHATE, NATURAL FLAVORINGS",
-      "problem": "Water and sodium phosphate are added to ground beef for moisture and binding. Ground beef should be ground beef. The taco seasoning also lists corn syrup solids and flour fillers.",
-      "real_kitchen_fix": "Use plain ground beef and season it in-house.",
+      "problem": "Water and sodium phosphate are added so the meat holds extra water. Under USDA rules (9 CFR 319.15), added phosphate and water mean this legally cannot be called \"ground beef\" at all: it is enhanced, moisture-injected beef. Ground beef should be just beef.",
+      "real_kitchen_fix": "Use plain ground beef and season it in house.",
       "verdict": "solid",
-      "citation": "Carolina Dining published ingredient label"
+      "citation": "USDA FSIS, 9 CFR 319.15; Carolina Dining ingredient label"
     },
     {
-      "dish": "Jerk Chicken with Pineapple Salsa",
-      "label_string": "Chicken: clean. Jerk seasoning blend adds: Caramel Color, Sulfiting Agents.",
-      "problem": "The chicken itself is honest, but the jerk blend carries caramel color (purely cosmetic) and sulfiting agents, a preservative that is also a declared allergen and can trigger reactions in some asthmatics.",
-      "real_kitchen_fix": "Real jerk seasoning is spices, not dye and sulfites.",
+      "dish": "Caribbean Rice and Red Beans",
+      "label_string": "Real base: basmati, kidney beans, onion, garlic, peppers, herbs. Flavor base adds: maltodextrin, hydrolyzed corn protein, disodium inosinate, disodium guanylate. Label: \"NO ADDED MSG\".",
+      "problem": "The dish starts from real ingredients, then leans on a processed flavor base. Disodium inosinate and guanylate are there to amplify the free glutamate from the hydrolyzed corn protein, which is exactly the situation where the FDA says a \"No added MSG\" claim is misleading.",
+      "real_kitchen_fix": "Build the flavor from sauteed mirepoix and real stock, the way the rest of the kitchen already cooks.",
       "verdict": "solid",
-      "citation": "Carolina Dining published ingredient label"
+      "citation": "FDA, Questions and Answers on MSG; Carolina Dining label"
     },
     {
       "dish": "Smoked Salmon Sushi",
       "label_string": "Pickled ginger: Red 40. Wasabi powder: Yellow 5, Blue 1.",
-      "problem": "Pickled ginger is naturally pale and real wasabi/horseradish is not neon green. These synthetic dyes exist purely to color the garnishes. The FDA moved to revoke Red 3 in 2025 and there is active pressure on the other dyes.",
-      "real_kitchen_fix": "Use undyed pickled ginger and real wasabi/horseradish.",
+      "problem": "Pickled ginger is naturally pale and real wasabi is not neon green. These petroleum-based dyes add only color. The FDA revoked Red 3 in January 2025 and in 2025 announced a push to phase petroleum-based dyes out of the food supply, so the regulators are already moving on exactly this.",
+      "real_kitchen_fix": "Use undyed pickled ginger and real wasabi or horseradish.",
       "verdict": "solid",
-      "citation": "Carolina Dining published ingredient label; FDA Red 3 action, 2025"
+      "citation": "FDA Red No. 3 revocation, Jan 2025; FDA/HHS dye phase-out announcement, 2025"
+    },
+    {
+      "dish": "Jerk Chicken",
+      "label_string": "Chicken: clean. Jerk seasoning blend may add: caramel color, sulfiting agents.",
+      "problem": "The chicken itself is honest. The seasoning carries caramel color (a cosmetic dye) and sulfites (a label-mandated preservative that can trigger reactions in some sulfite-sensitive asthmatics). Both are avoidable in a scratch blend. Note: sulfites are a regulated sensitivity trigger, not a top-9 allergen.",
+      "real_kitchen_fix": "Real jerk is whole spices, not dye and preservative. Worth confirming UNC's exact blend, since some commercial blends use no sulfites.",
+      "verdict": "solid",
+      "citation": "FDA sulfite labeling rule (>=10 ppm); commercial jerk-blend labels"
     }
   ],
   "mentions": [
     { "item": "Jarred chopped garlic", "note": "Contains phosphoric acid, sodium benzoate, and potassium sorbate, while other dishes use fresh garlic. A small, avoidable inconsistency." },
-    { "item": "Beta-carotene colorant in the oil blend", "note": "Cosmetic, but it is at least a natural colorant, so we go easy on it." },
-    { "item": "Chipotle Lime Chicken solution", "note": "Up to 2% water-and-vinegar solution. Mild compared to a phosphate injection. We note it only to show we read carefully." }
+    { "item": "Refining strips the vitamin E", "note": "Refining removes much of the natural vitamin E and polyphenols that whole-food oils keep. We are not claiming refined oil spoils faster (it does not necessarily): just that those compounds are gone." }
   ],
   "do_not_attack": [
-    { "additive": "Silicon dioxide (in chili powder)", "why_benign": "A ubiquitous, inert anti-caking agent. Trivial." },
-    { "additive": "Carob bean gum (in cream cheese)", "why_benign": "A natural thickener made from carob seeds. Benign." },
-    { "additive": "Calcium chloride (in canned beans)", "why_benign": "A standard, harmless firming agent." },
-    { "additive": "Enriched-flour B-vitamins (niacin, thiamine, folic acid)", "why_benign": "That is fortification, an actual public-health good. A vitamin list is not a chemical list." }
+    { "additive": "Silicon dioxide (E551, in chili powder)", "why_benign": "A ubiquitous, inert anti-caking agent. Trivial." },
+    { "additive": "Carob / locust bean gum (E410, in cream cheese)", "why_benign": "A natural thickener made from carob seeds. Benign." },
+    { "additive": "Calcium chloride (E509, in canned beans)", "why_benign": "A standard, harmless firming agent." },
+    { "additive": "Enriched-flour B-vitamins (niacin, thiamine, riboflavin, folic acid)", "why_benign": "That is fortification, an actual public-health good. A vitamin list is not a chemical list." },
+    { "additive": "Chipotle Lime Chicken's \"up to 2% solution of water, vinegar\"", "why_benign": "Mild. A far cry from a phosphate injection. We note it only to show we read carefully." },
+    { "additive": "Beta-carotene colorant in the oil blend", "why_benign": "Cosmetic, but at least a natural colorant, so we go easy on it." }
   ],
   "clean_praise": [
+    { "dish": "Caribbean Rice and Red Beans (the base)", "why": "Real basmati, kidney beans, and aromatics. The bones of the dish are right: it is only the shortcut flavor base we flag." },
+    { "dish": "Chipotle Lime Chicken", "why": "Only a mild 2% water-and-vinegar solution. Essentially honest." },
     { "dish": "Cajun Chicken", "why": "Chicken, oil, real spices. Honest." },
-    { "dish": "BBQ Shredded Chicken and Jerk Chicken bases", "why": "Real chicken with no added solution. The base proteins here are mostly honest, and we say so." }
+    { "dish": "BBQ and Jerk chicken bases", "why": "Real chicken with no added solution. The base proteins here are mostly honest, and we say so." }
   ],
   "oil_section": {
-    "blend_breakdown": "Label reads OIL BLEND VEGETABLE 90 / EVO 10: \"Vegetable Oil (May contain one or more of: Soybean, Canola, Corn, Sunflower); Olive Oil; Colorant: Beta-Carotene E160a.\" So ~90% refined seed oils (whichever is cheapest that week), 10% olive oil, plus a colorant to fake the golden look.",
+    "blend_breakdown": "Label: OIL BLEND VEGETABLE 90 / EVO 10. Ingredients: \"Vegetable Oil (may contain one or more of: Soybean, Canola, Corn, Sunflower); Olive Oil; Colorant: Beta-Carotene E160a.\" So about 90% refined seed oil (whichever is cheapest that week), about 10% olive oil, tinted golden with added beta-carotene so it reads as olive oil.",
     "lead_arguments": [
-      { "point": "It is ultra-processed, not pressed", "detail": "Refined seed oils are typically solvent-extracted with hexane, then bleached and deodorized. That is the honest objection: this is an industrial product, not pressed oil.", "citation": "draft - pending verification" },
-      { "point": "Deodorization creates trace trans fat", "detail": "Steam-stripping at ~400 to 500 F generates low levels of trans fat even in oils labeled 0g, because labels can read 0g under 0.5g per serving.", "citation": "draft - pending verification" },
-      { "point": "The name oversells the olive", "detail": "Calling it a 90/10 blend with a 10% olive minority, then adding a colorant, is misleading about what you are actually cooking in.", "citation": "Carolina Dining label" }
+      { "point": "It is hexane-extracted and undisclosed", "detail": "Roughly 99% of commodity soybean oil is washed out of the seed with hexane, a petroleum solvent. US rules let processors use it without listing it and set no residue limit specific to edible oils (the EU caps it at 1 mg/kg). Refining removes almost all of it, so this is a transparency-and-processing point, not a claim that you are drinking hexane.", "citation": "EPA Solvent Extraction NESHAP; PMC review 2022; EUFIC" },
+      { "point": "The name oversells the olive", "detail": "It is mostly interchangeable refined seed oil that the supplier can swap by price, with only about 10% olive oil, tinted gold with beta-carotene to look like the real thing. That is a marketing-grade product, not what \"olive oil\" implies.", "citation": "Carolina Dining label; Centra Foods labeling explainer" },
+      { "point": "Deodorization makes trace trans fat the label can hide", "detail": "Steam-stripping oil at about 240 to 270 C creates small amounts of trans fat, and \"0 g trans fat\" is legal under 0.5 g per serving. Honest caveat: the amounts are small, far below the old partially hydrogenated oils. The real objection is that the oil is heavily industrially refined, not that it is a trans-fat bomb.", "citation": "Cmolik et al., Eur. J. Lipid Sci. Technol.; Harvard Nutrition Source" }
     ],
     "deeper_theory": [
-      { "point": "Omega-6 overconsumption", "detail": "Linoleic acid is essential but modern diets supply far more than needed. This is a quantity argument, not poison." },
-      { "point": "PUFA oxidation", "detail": "Polyunsaturated fats oxidize more readily than saturated fats. Treat as mechanism/theory, not settled clinical fact." }
+      { "point": "Saturated fat may raise mostly large-buoyant LDL", "detail": "THEORY, not settled fact: some work suggests saturated fat raises mainly the large-buoyant LDL subfraction, which is less tightly linked to atherosclerosis than small-dense LDL. Keep this in your back pocket; do not lead with it." },
+      { "point": "Refined carbs may shift LDL small and dense", "detail": "THEORY, not settled fact: refined carbohydrate may push LDL toward the small-dense, more atherogenic subfraction more than saturated fat does." },
+      { "point": "Omega-6 to arachidonic acid to eicosanoids", "detail": "THEORY, not settled fact: linoleic acid can convert to arachidonic acid, a precursor to pro-inflammatory signaling molecules. Controlled trials have not shown that dietary linoleic acid actually raises inflammation markers, so treat this as mechanism, not proof." },
+      { "point": "PUFA oxidation in membranes", "detail": "THEORY, not settled fact: polyunsaturated fats oxidize more readily than saturated fats and, incorporated into mitochondrial membranes, may contribute to oxidative stress." }
     ]
   },
+  "do_not_claim": [
+    { "claim": "\"You are ingesting hexane from the oil\"", "reason": "We do not say this. Refining removes almost all of it. The honest point is only that hexane is used in processing and is not disclosed." },
+    { "claim": "\"Refined oil oxidizes faster\"", "reason": "Dropped. Refining also strips the pro-oxidants, so refined oil is often equally or more shelf-stable. We keep only the nutrient-loss point (less vitamin E and polyphenols)." },
+    { "claim": "\"You need saturated fat for hormones and to absorb vitamins\"", "reason": "Softened. The body makes its own saturated fat, and any dietary fat (including olive oil) absorbs fat-soluble vitamins. We keep the biochemistry, not as a reason to eat more animal fat." },
+    { "claim": "\"The trans fat in meat is harmless\"", "reason": "Softened. It is a dose story: the tiny amounts in whole food have not shown the harm industrial trans fat did, but it is not a molecular free pass. Industrial trans fat is already federally banned." },
+    { "claim": "\"We eat far too much linoleic acid\"", "reason": "Softened. Current intake sits inside official recommended ranges and large studies do not show harm. Our argument is whole-food displacement and processing quality, not that seed oils are poison." },
+    { "claim": "\"Sulfites are a declared allergen\"", "reason": "Corrected. Sulfites are a regulated sensitivity trigger (label-mandated at 10 ppm and up), not one of the top-9 major allergens." }
+  ],
   "softened_or_dropped": [],
   "signoff": "Real food. Real labels. That is the whole ask."
 }

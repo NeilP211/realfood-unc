@@ -196,6 +196,7 @@ async function boot() {
   renderChips('#mentions', state.claims?.mentions, (m) => ({ title: m.item, body: m.note }), 'Reviewing the minor flags...');
   renderChips('#doNotAttack', state.claims?.do_not_attack, (m) => ({ title: m.additive, body: m.why_benign }), 'Confirming what to leave alone...');
   renderChips('#cleanPraise', state.claims?.clean_praise, (m) => ({ title: m.dish, body: m.why }), 'Loading...');
+  renderChips('#doNotClaim', state.claims?.do_not_claim, (m) => ({ title: m.claim, body: m.reason }), 'Loading our self-corrections...');
   renderOil();
   renderAsks(); renderAskList();
   renderTable(); // re-run so flagged rows get marked after claims load

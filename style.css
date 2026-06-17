@@ -111,6 +111,11 @@ a { color: inherit; }
 .chip-grid.fair .chip { border-left: 3px solid var(--tar); }
 .chip-grid.clean .chip { border-left: 3px solid var(--green); }
 
+/* where we hold back */
+.holdback { background: #08070533; }
+.holdback #doNotClaim .chip { border-left: 3px solid var(--gold); }
+.num.check { color: var(--green); }
+
 /* oil */
 .oil-blend { margin-bottom: 30px; }
 .oil-bar { display: flex; height: 46px; border-radius: 5px; overflow: hidden; border: 1px solid #322c20; font-family: "JetBrains Mono", monospace; font-size: 12px; }
