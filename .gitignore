@@ -4,6 +4,6 @@ data/raw/
 # os / tooling
 .DS_Store
 .playwright-mcp/
-*.jpeg
-*.png
+/*.jpeg
+/*.png
 node_modules/

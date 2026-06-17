@@ -4,7 +4,9 @@ A student-built case for cutting cosmetic and needless additives and refined see
 **UNC Chapel Hill (Carolina Dining Services)**, and bringing back whole foods, backed by a full
 catalogue of every dish served this semester.
 
-Live site: _(GitHub Pages link added on deploy)_
+Live site: **https://neilp211.github.io/realfood-unc/**
+
+![Real Food UNC](docs/preview.png)
 
 ## The argument, in one line
 
