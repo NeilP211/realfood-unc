@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Food UNC :: bring back whole foods at Carolina Dining</title>
+  <meta name="description" content="A student-built case for cutting cosmetic additives and refined seed oils from UNC Chapel Hill dining, backed by a full catalogue of every dish served this semester." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">REAL FOOD <span class="brand-unc">UNC</span></span>
+    <nav>
+      <a href="#receipts">The receipts</a>
+      <a href="#oil">The oil</a>
+      <a href="#inventory">The catalogue</a>
+      <a href="#ask">The ask</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="kicker">Carolina Dining Services // a student review of what is actually in the food</p>
+    <h1>The food that is <span class="hl">supposed to be real</span><br />should actually be real.</h1>
+    <p class="lede">
+      We are not asking you to make dessert healthy. Cereal is cereal, cake is cake, and we
+      do not care. We are asking that the chicken, the beef, the rice, and the oil you cook
+      everything in be what they say they are: real food, not a label full of additives.
+    </p>
+    <div id="asks" class="asks"><!-- injected from claims.json --></div>
+    <div id="statband" class="statband"><!-- injected from meta.json --></div>
+    <p class="scope-note" id="scopeNote"></p>
+  </section>
+
+  <!-- RECEIPTS -->
+  <section id="receipts" class="band">
+    <div class="band-head">
+      <h2><span class="num">01</span> The receipts</h2>
+      <p>Pulled from Carolina Dining's own published ingredient labels. We are being fair on
+        purpose: the base proteins here are mostly honest, and we say so. That is what makes
+        the additive flags land.</p>
+    </div>
+
+    <h3 class="tier tier-flag">Strong flags <span>cosmetic or needless additives in food that should be simple</span></h3>
+    <div id="strongFlags" class="receipt-grid"></div>
+
+    <h3 class="tier tier-mention">Worth a mention <span>real, but minor: we note them to show we read carefully</span></h3>
+    <div id="mentions" class="chip-grid"></div>
+
+    <h3 class="tier tier-fair">We are NOT mad about these <span>standard, benign, or actively good: leave them alone</span></h3>
+    <div id="doNotAttack" class="chip-grid fair"></div>
+
+    <h3 class="tier tier-clean">Credit where due <span>dishes that are already honest whole food</span></h3>
+    <div id="cleanPraise" class="chip-grid clean"></div>
+  </section>
+
+  <!-- OIL -->
+  <section id="oil" class="band band-dark">
+    <div class="band-head">
+      <h2><span class="num">02</span> The oil</h2>
+      <p>Nearly everything fried, sauteed, or dressed touches one blend. Here is what is in it,
+        and why "ultra-processed" is the honest objection, not internet folklore.</p>
+    </div>
+    <div id="oilBlend" class="oil-blend"></div>
+    <div class="oil-cols">
+      <div>
+        <h3 class="tier tier-flag">Lead with this <span>defensible, sourced</span></h3>
+        <div id="oilLead" class="arg-list"></div>
+      </div>
+      <div>
+        <h3 class="tier tier-mention">Deeper theory <span>mechanism, not settled fact: keep in your back pocket</span></h3>
+        <div id="oilTheory" class="arg-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVENTORY -->
+  <section id="inventory" class="band">
+    <div class="band-head">
+      <h2><span class="num">03</span> The catalogue</h2>
+      <p>We scraped every dish Carolina Dining served this semester from the public menu feed,
+        then kept the foods that are supposed to be whole. Filter it yourself. "Days" is how
+        many distinct menu days the dish appeared.</p>
+    </div>
+    <div class="filters">
+      <input id="search" type="search" placeholder="search a dish (e.g. beef, rice, salmon)" />
+      <div id="catFilters" class="cat-filters"></div>
+      <label class="toggle"><input type="checkbox" id="halalOnly" /> Halal only</label>
+      <label class="toggle"><input type="checkbox" id="wholeOnly" checked /> Whole foods only</label>
+    </div>
+    <p id="invCount" class="inv-count"></p>
+    <div class="table-wrap">
+      <table id="invTable">
+        <thead>
+          <tr>
+            <th data-sort="food_name">Dish</th>
+            <th data-sort="category">Category</th>
+            <th data-sort="days_served" class="sorted-desc">Days</th>
+            <th data-sort="calories_kcal">kcal</th>
+            <th data-sort="halal">Halal</th>
+            <th class="th-tags">Tags / allergens</th>
+          </tr>
+        </thead>
+        <tbody id="invBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ASK -->
+  <section id="ask" class="band band-dark closing">
+    <div class="band-head">
+      <h2><span class="num">04</span> The ask</h2>
+    </div>
+    <ol id="askList" class="ask-list"></ol>
+    <p class="close-line">
+      None of this is a demand to make food bland or expensive. It is a request to let real
+      food be real: cook in better fat, drop the cosmetic dyes and fillers, and serve the
+      honest version of the dishes the kitchen already makes well.
+    </p>
+    <p class="signoff" id="signoff"></p>
+  </section>
+
+  <footer>
+    <p>Built by students who eat here. Dish data scraped from the public Carolina Dining menu
+      feed (<span id="footDates"></span>). Ingredient details from Carolina Dining's published
+      labels. This is a good-faith review, not an accusation of wrongdoing.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

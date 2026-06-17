@@ -1,0 +1,27 @@
+{
+  "generated_for": "Real Food UNC",
+  "source": "eatunc.com (UNC Carolina Dining Services menus)",
+  "halls": [
+    "chase",
+    "lenoir"
+  ],
+  "scan_window": {
+    "start": "2026-01-04",
+    "end": "2026-05-15"
+  },
+  "dates_with_data": 117,
+  "first_date": "2026-01-04",
+  "last_date": "2026-05-08",
+  "payloads_processed": 264,
+  "total_distinct_dishes": 1474,
+  "whole_food_dishes": 902,
+  "by_category": {
+    "junk": 341,
+    "dairy": 83,
+    "other": 231,
+    "fruit": 9,
+    "starch": 191,
+    "protein": 358,
+    "vegetable": 261
+  }
+}

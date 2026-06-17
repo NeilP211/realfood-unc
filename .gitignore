@@ -1,0 +1,9 @@
+# cached raw menu payloads (large, regenerable via scripts/scrape.mjs)
+data/raw/
+
+# os / tooling
+.DS_Store
+.playwright-mcp/
+*.jpeg
+*.png
+node_modules/

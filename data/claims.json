@@ -1,0 +1,71 @@
+{
+  "_note": "DRAFT from source doc, used to verify rendering. Overwritten by the verified fact-check output.",
+  "hero_asks": [
+    "Cook in real fat: replace the 90/10 refined-seed-oil blend with olive oil, and use a higher-quality avocado oil for high-heat stations.",
+    "Drop the cosmetic and needless additives: synthetic dyes, caramel color, added phosphate in ground beef, and MSG-family flavor bases in dishes that should be built from real ingredients.",
+    "Serve the honest version of the dishes you already make well, with short, readable ingredient lists."
+  ],
+  "strong_flags": [
+    {
+      "dish": "Caribbean Rice and Red Beans",
+      "label_string": "Real base: basmati, kidney beans, onion, garlic, peppers, herbs. Flavor base adds: Maltodextrin, Hydrolyzed Corn Protein, Disodium Inosinate, Disodium Guanylate. Label: \"NO ADDED MSG\".",
+      "problem": "The dish starts from real ingredients, then leans on a shortcut flavor base built on MSG-family umami enhancers (inosinate and guanylate). The \"NO ADDED MSG\" line is a dodge: these are typically paired with hidden glutamates and do the same job.",
+      "real_kitchen_fix": "Build the flavor from sauteed mirepoix and real stock, the way the rest of the kitchen already cooks.",
+      "verdict": "solid",
+      "citation": "Carolina Dining published ingredient label"
+    },
+    {
+      "dish": "Santa Fe Beef",
+      "label_string": "BEEF, WATER, SALT, SODIUM PHOSPHATE, NATURAL FLAVORINGS",
+      "problem": "Water and sodium phosphate are added to ground beef for moisture and binding. Ground beef should be ground beef. The taco seasoning also lists corn syrup solids and flour fillers.",
+      "real_kitchen_fix": "Use plain ground beef and season it in-house.",
+      "verdict": "solid",
+      "citation": "Carolina Dining published ingredient label"
+    },
+    {
+      "dish": "Jerk Chicken with Pineapple Salsa",
+      "label_string": "Chicken: clean. Jerk seasoning blend adds: Caramel Color, Sulfiting Agents.",
+      "problem": "The chicken itself is honest, but the jerk blend carries caramel color (purely cosmetic) and sulfiting agents, a preservative that is also a declared allergen and can trigger reactions in some asthmatics.",
+      "real_kitchen_fix": "Real jerk seasoning is spices, not dye and sulfites.",
+      "verdict": "solid",
+      "citation": "Carolina Dining published ingredient label"
+    },
+    {
+      "dish": "Smoked Salmon Sushi",
+      "label_string": "Pickled ginger: Red 40. Wasabi powder: Yellow 5, Blue 1.",
+      "problem": "Pickled ginger is naturally pale and real wasabi/horseradish is not neon green. These synthetic dyes exist purely to color the garnishes. The FDA moved to revoke Red 3 in 2025 and there is active pressure on the other dyes.",
+      "real_kitchen_fix": "Use undyed pickled ginger and real wasabi/horseradish.",
+      "verdict": "solid",
+      "citation": "Carolina Dining published ingredient label; FDA Red 3 action, 2025"
+    }
+  ],
+  "mentions": [
+    { "item": "Jarred chopped garlic", "note": "Contains phosphoric acid, sodium benzoate, and potassium sorbate, while other dishes use fresh garlic. A small, avoidable inconsistency." },
+    { "item": "Beta-carotene colorant in the oil blend", "note": "Cosmetic, but it is at least a natural colorant, so we go easy on it." },
+    { "item": "Chipotle Lime Chicken solution", "note": "Up to 2% water-and-vinegar solution. Mild compared to a phosphate injection. We note it only to show we read carefully." }
+  ],
+  "do_not_attack": [
+    { "additive": "Silicon dioxide (in chili powder)", "why_benign": "A ubiquitous, inert anti-caking agent. Trivial." },
+    { "additive": "Carob bean gum (in cream cheese)", "why_benign": "A natural thickener made from carob seeds. Benign." },
+    { "additive": "Calcium chloride (in canned beans)", "why_benign": "A standard, harmless firming agent." },
+    { "additive": "Enriched-flour B-vitamins (niacin, thiamine, folic acid)", "why_benign": "That is fortification, an actual public-health good. A vitamin list is not a chemical list." }
+  ],
+  "clean_praise": [
+    { "dish": "Cajun Chicken", "why": "Chicken, oil, real spices. Honest." },
+    { "dish": "BBQ Shredded Chicken and Jerk Chicken bases", "why": "Real chicken with no added solution. The base proteins here are mostly honest, and we say so." }
+  ],
+  "oil_section": {
+    "blend_breakdown": "Label reads OIL BLEND VEGETABLE 90 / EVO 10: \"Vegetable Oil (May contain one or more of: Soybean, Canola, Corn, Sunflower); Olive Oil; Colorant: Beta-Carotene E160a.\" So ~90% refined seed oils (whichever is cheapest that week), 10% olive oil, plus a colorant to fake the golden look.",
+    "lead_arguments": [
+      { "point": "It is ultra-processed, not pressed", "detail": "Refined seed oils are typically solvent-extracted with hexane, then bleached and deodorized. That is the honest objection: this is an industrial product, not pressed oil.", "citation": "draft - pending verification" },
+      { "point": "Deodorization creates trace trans fat", "detail": "Steam-stripping at ~400 to 500 F generates low levels of trans fat even in oils labeled 0g, because labels can read 0g under 0.5g per serving.", "citation": "draft - pending verification" },
+      { "point": "The name oversells the olive", "detail": "Calling it a 90/10 blend with a 10% olive minority, then adding a colorant, is misleading about what you are actually cooking in.", "citation": "Carolina Dining label" }
+    ],
+    "deeper_theory": [
+      { "point": "Omega-6 overconsumption", "detail": "Linoleic acid is essential but modern diets supply far more than needed. This is a quantity argument, not poison." },
+      { "point": "PUFA oxidation", "detail": "Polyunsaturated fats oxidize more readily than saturated fats. Treat as mechanism/theory, not settled clinical fact." }
+    ]
+  },
+  "softened_or_dropped": [],
+  "signoff": "Real food. Real labels. That is the whole ask."
+}
